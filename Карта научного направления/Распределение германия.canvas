@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"8ce29c4ada9f01bf","type":"text","text":"","x":649,"y":851,"width":250,"height":60},
+		{"id":"ge_landscape","type":"text","text":"## Распределение германия\n\nИсследовательская задача: определить, какая доля германия переходит в каждый измеряемый поток и как это зависит от режима.\n\nРабочая постановка; потоки и точки отбора уточняются по реальной установке.","x":730,"y":0,"width":630,"height":210,"color":"5"},
+		{"id":"ge_input","type":"text","text":"## Исходный уголь\n\n• Масса поданного угля\n• Концентрация германия\n• Расчёт количества германия на входе\n\nВажно сопоставить пробы и основу расчёта: влажную или сухую массу.","x":-250,"y":450,"width":400,"height":260},
+		{"id":"ge_streams","type":"text","text":"## Продукты и пробы\n\n• Шлак\n• Уловленные частицы / зола\n• Газовый поток и неуловленный унос\n\nСостав потоков и возможность отбора нужно проверить на стенде.","x":250,"y":450,"width":400,"height":260},
+		{"id":"ge_metrics","type":"text","text":"## Главный показатель\n\nДоля германия в потоке = масса Ge в потоке / масса Ge во входном угле × 100%.\n\nДля твёрдой фракции: масса Ge = масса фракции × концентрация Ge.","x":750,"y":450,"width":400,"height":260},
+		{"id":"ge_balance","type":"text","text":"## Проверка баланса\n\nСопоставить германий на входе с суммой измеренных выходов.\n\nНеучтённый остаток может включать потери и погрешность; он не равен автоматически газовой доле.","x":1250,"y":450,"width":400,"height":260},
+		{"id":"ge_factors","type":"text","text":"## 🟠 Что сравнивать\n\nТемпература, подача воздуха, свойства угля, время пребывания и режим плазмотрона.\n\nВыбор факторов и контроль остальных условий требуют согласования со стендом.","x":250,"y":970,"width":470,"height":250,"color":"2"},
+		{"id":"ge_research","type":"text","text":"## 🟣 Рабочий вопрос\n\nКак изменение режима влияет на долю германия в уловленных частицах и шлаке при сопоставимом составе угля?\n\nНаучная новизна пока не установлена.","x":750,"y":970,"width":470,"height":250,"color":"6"},
+		{"id":"ge_source","type":"text","text":"## ⚪ Первая статья\n\nWu, Zhou, Zhou (2024). *Experimental Investigation on Gallium and Germanium Migration in Coal Gangue Combustion*.\n\n[DOI: 10.3390/min14050476](https://doi.org/10.3390/min14050476)\n\nУгольная порода, лабораторное сжигание 600–1000 °C. При росте температуры содержание Ge в твёрдых продуктах снижалось. Не эксперимент на нашей установке.","x":1250,"y":970,"width":500,"height":295,"color":"#808080"}
+	],
+	"edges":[
+		{"id":"ge_m_0","fromNode":"ge_landscape","fromSide":"bottom","toNode":"ge_input","toSide":"top"},
+		{"id":"ge_m_1","fromNode":"ge_landscape","fromSide":"bottom","toNode":"ge_streams","toSide":"top"},
+		{"id":"ge_m_2","fromNode":"ge_landscape","fromSide":"bottom","toNode":"ge_metrics","toSide":"top"},
+		{"id":"ge_m_3","fromNode":"ge_landscape","fromSide":"bottom","toNode":"ge_balance","toSide":"top"},
+		{"id":"ge_factor_edge","fromNode":"ge_streams","fromSide":"bottom","toNode":"ge_factors","toSide":"top"},
+		{"id":"ge_question_edge","fromNode":"ge_metrics","fromSide":"bottom","toNode":"ge_research","toSide":"top"},
+		{"id":"ge_source_edge","fromNode":"ge_balance","fromSide":"bottom","toNode":"ge_source","toSide":"top"}
+	]
+}
